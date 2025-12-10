@@ -7,3 +7,4 @@ public enum TransactionType {
     PIX_TRANSFER_IN
 }
 
+

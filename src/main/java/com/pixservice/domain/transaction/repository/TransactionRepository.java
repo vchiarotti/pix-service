@@ -13,3 +13,4 @@ public interface TransactionRepository {
     BigDecimal calculateBalanceUntil(UUID walletId, LocalDateTime until);
 }
 
+

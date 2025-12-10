@@ -17,3 +17,4 @@ public interface WalletJpaRepository extends JpaRepository<WalletJpaEntity, UUID
     Optional<WalletJpaEntity> findByIdWithLock(@Param("id") UUID id);
 }
 
+

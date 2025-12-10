@@ -13,3 +13,4 @@ public interface WalletRepository {
     boolean existsById(UUID id);
 }
 
+

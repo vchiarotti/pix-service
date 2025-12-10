@@ -9,3 +9,4 @@ CREATE TABLE idempotency_keys (
 
 CREATE INDEX idx_idempotency_keys_scope_key ON idempotency_keys(scope, key_value);
 
+

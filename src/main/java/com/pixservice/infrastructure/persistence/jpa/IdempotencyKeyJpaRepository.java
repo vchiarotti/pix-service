@@ -8,3 +8,4 @@ public interface IdempotencyKeyJpaRepository extends JpaRepository<IdempotencyKe
     Optional<IdempotencyKeyJpaEntity> findByScopeAndKeyValue(String scope, String keyValue);
 }
 
+

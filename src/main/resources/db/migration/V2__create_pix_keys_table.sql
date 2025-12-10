@@ -10,3 +10,4 @@ CREATE TABLE pix_keys (
 CREATE INDEX idx_pix_keys_wallet_id ON pix_keys(wallet_id);
 CREATE INDEX idx_pix_keys_key_value ON pix_keys(key_value);
 
+

@@ -9,3 +9,4 @@ CREATE TABLE wallets (
 
 CREATE INDEX idx_wallets_user_id ON wallets(user_id);
 
+

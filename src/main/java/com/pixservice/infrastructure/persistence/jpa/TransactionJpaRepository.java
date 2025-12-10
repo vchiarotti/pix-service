@@ -19,3 +19,4 @@ public interface TransactionJpaRepository extends JpaRepository<TransactionJpaEn
     BigDecimal calculateBalanceUntil(@Param("walletId") UUID walletId, @Param("until") LocalDateTime until);
 }
 
+

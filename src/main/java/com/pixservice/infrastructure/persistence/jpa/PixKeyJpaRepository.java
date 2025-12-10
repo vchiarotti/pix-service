@@ -11,3 +11,4 @@ public interface PixKeyJpaRepository extends JpaRepository<PixKeyJpaEntity, UUID
     boolean existsByKeyValue(String keyValue);
 }
 
+

@@ -10,3 +10,4 @@ public interface PixWebhookEventJpaRepository extends JpaRepository<PixWebhookEv
     List<PixWebhookEventJpaEntity> findByEndToEndIdOrderByOccurredAtAsc(String endToEndId);
 }
 
+
