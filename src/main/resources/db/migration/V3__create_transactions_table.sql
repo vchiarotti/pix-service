@@ -12,3 +12,4 @@ CREATE INDEX idx_transactions_created_at ON transactions(created_at);
 CREATE INDEX idx_transactions_pix_transfer_id ON transactions(pix_transfer_id);
 
 
+

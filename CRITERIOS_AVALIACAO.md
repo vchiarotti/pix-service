@@ -189,3 +189,4 @@ Este documento demonstra como cada critério de avaliação está contemplado no
 2. Event sourcing para melhor rastreabilidade
 
 
+

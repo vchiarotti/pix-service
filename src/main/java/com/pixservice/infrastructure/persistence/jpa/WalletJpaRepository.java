@@ -18,3 +18,4 @@ public interface WalletJpaRepository extends JpaRepository<WalletJpaEntity, UUID
 }
 
 
+

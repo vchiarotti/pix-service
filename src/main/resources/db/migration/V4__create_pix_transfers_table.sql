@@ -15,3 +15,4 @@ CREATE INDEX idx_pix_transfers_to_wallet_id ON pix_transfers(to_wallet_id);
 CREATE INDEX idx_pix_transfers_status ON pix_transfers(status);
 
 
+

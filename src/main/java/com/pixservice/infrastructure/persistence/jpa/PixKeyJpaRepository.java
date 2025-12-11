@@ -12,3 +12,4 @@ public interface PixKeyJpaRepository extends JpaRepository<PixKeyJpaEntity, UUID
 }
 
 
+
